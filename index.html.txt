@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Seu Produto - Solução Inteligente</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #f4f7f6;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: #1a1a1a;
+            color: #fff;
+            text-align: center;
+            padding: 2rem 1rem;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 2rem auto;
+            background: #fff;
+            padding: 2.5rem;
+            border-radius: 8px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+        }
+
+        h1 {
+            font-size: 2.2rem;
+            margin-bottom: 0.5rem;
+            color: #2c3e50;
+        }
+
+        .price {
+            font-size: 1.8rem;
+            color: #27ae60;
+            font-weight: bold;
+            margin: 1.5rem 0;
+        }
+
+        .features {
+            margin: 2rem 0;
+            list-style: none;
+        }
+
+        .features li {
+            padding: 0.5rem 0;
+            border-bottom: 1px solid #eee;
+        }
+
+        .btn-comprar {
+            display: block;
+            width: 100%;
+            background-color: #27ae60;
+            color: #fff;
+            padding: 1rem;
+            text-align: center;
+            text-decoration: none;
+            font-size: 1.2rem;
+            font-weight: bold;
+            border-radius: 5px;
+            transition: background 0.3s ease;
+            border: none;
+            cursor: pointer;
+        }
+
+        .btn-comprar:hover {
+            background-color: #219653;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Acelere seus Resultados com Análise de Dados</h1>
+        <p>A ferramenta definitiva para otimizar suas operações.</p>
+    </header>
+
+    <div class="container">
+        <h2>O que você vai receber:</h2>
+        <ul class="features">
+            <li>✔ Acesso imediato à plataforma de análise</li>
+            <li>✔ Suporte técnico dedicado</li>
+            <li>✔ Atualizações automáticas incluídas</li>
+            <li>✔ Planilhas analíticas de alta performance</li>
+        </ul>
+
+        <div class="price">US$ 49.00</div>
+
+        <button class="btn-comprar" onclick="alert('Redirecionando para o pagamento...')">Comprar Agora</button>
+    </div>
+
+</body>
+</html>
